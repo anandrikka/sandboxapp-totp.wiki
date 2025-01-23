@@ -60,3 +60,7 @@ React, Spring Boot, Spring JPA, Java, Postgres, JWT
 |-------------|------------|------------------------|
 | GET         | /          | React Frontend         |
 | GET         | /heartbeat | Health check endpoint. |
+
+### Database Schema
+
+![image](https://github.com/user-attachments/assets/970eeb4a-35e0-4746-bfd9-e22af811af46)
